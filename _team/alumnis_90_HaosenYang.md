@@ -5,5 +5,5 @@ description: AI representation
 img: assets/img/members/haosen.png
 homepage: https://scholar.google.com/citations?user=H8uoAdMAAAAJ&hl=zh-CN
 importance: 90
-category: alumni
+category: Alumnis
 ---
