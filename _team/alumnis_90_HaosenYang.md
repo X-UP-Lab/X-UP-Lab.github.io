@@ -1,9 +1,9 @@
 ---
 layout: page
 name: Haosen Yang
-description: General representation
+description: AI representation
 img: assets/img/members/haosen.png
 homepage: https://scholar.google.com/citations?user=H8uoAdMAAAAJ&hl=zh-CN
-importance: 98
-category: PhDs
+importance: 90
+category: alumni
 ---
