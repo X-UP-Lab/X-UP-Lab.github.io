@@ -1,7 +1,7 @@
 ---
 layout: page
 name: Wenqing Wang
-description: 3D GenAI (w/ Josef Kittler)
+description: 3D GenAI (Josef Kittler)
 img: assets/img/members/wenqing.png
 homepage: https://scholar.google.com/citations?hl=en&user=kH-E48MAAAAJ
 importance: 96
